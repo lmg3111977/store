@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>테마 모음집 | 데스크탑과 Chrome 테마 한 쌍</title>
+<meta name="description" content="이륙하라 16기와 구름언덕. 데스크탑과 Chrome을 같은 풍경으로 꾸미는 테마 모음집입니다.">
+<meta property="og:title" content="테마 모음집">
+<meta property="og:description" content="데스크탑과 Chrome을 같은 풍경으로 꾸미는 테마를 한 쌍씩 모았습니다.">
+<meta property="og:url" content="https://lmg3111977.github.io/store/">
+<meta property="og:image" content="https://lmg3111977.github.io/store/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: "Jua Title"; src: url("font/jua-title.woff") format("woff"); font-display: swap; }
+* { box-sizing: border-box; }
+html { color-scheme: light; scroll-behavior: smooth; }
+body { margin: 0; color: #1d2a4d; background: #fff; font: 17px/1.6 "Pretendard", "Segoe UI", "Malgun Gothic", sans-serif; word-break: keep-all; }
+h1, h2, p, figure, fieldset { margin: 0; }
+h1, h2, .site { font-family: "Jua Title", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.15; }
+a { color: inherit; text-underline-offset: .25em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.wrap { width: min(1320px, 100% - 48px); margin-inline: auto; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 18px; }
+.site { font-size: 1.3rem; }
+nav { display: flex; gap: 22px; }
+nav a { padding-block: 8px; }
+.intro { padding-block: clamp(20px, 4vw, 48px) clamp(32px, 5vw, 60px); }
+h1 { font-size: clamp(2.2rem, 5.4vw, 4.4rem); }
+.intro p { margin-top: 14px; font-size: 1.12rem; }
+
+.couple { background: var(--ground); color: var(--text); padding-block: clamp(36px, 5vw, 68px); }
+.takeoff { --ground: #343a86; --text: #fff; --button: #ffd27a; --button-text: #2a2354; }
+.cloudhill { --ground: #cfe8dc; --text: #173f38; --button: #17584a; --button-text: #fff; }
+.name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-bottom: 24px; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+
+.pair { display: grid; grid-template-columns: 1fr 1fr; }
+.half img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.half:first-child img { border-radius: 20px 0 0 20px; }
+.half:last-child img { border-radius: 0 20px 20px 0; }
+.info { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px 28px 0 0; }
+.half:last-child .info { padding: 20px 0 0 28px; }
+h3 { margin: 0; font-size: 1.3rem; line-height: 1.3; }
+.get { display: inline-block; padding: 11px 22px; border-radius: 999px; background: var(--button); color: var(--button-text); font-weight: 700; text-decoration: none; }
+.get:focus-visible { outline-color: var(--text); }
+.get:hover { text-decoration: underline; }
+.get.soon { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+
+fieldset { display: flex; flex-wrap: wrap; gap: 4px 20px; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+label { display: flex; align-items: center; gap: 8px; min-height: 36px; cursor: pointer; }
+input { width: 18px; height: 18px; margin: 0; accent-color: var(--button); }
+
+footer { padding-block: 32px 48px; font-size: .95rem; }
+footer p + p { margin-top: 6px; }
+
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 32px); }
+  .pair { grid-template-columns: 1fr; gap: 36px; }
+  .half:first-child img, .half:last-child img { border-radius: 16px; }
+  .info, .half:last-child .info { padding: 16px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="site">테마 모음집</span>
+  <nav aria-label="작품"><a href="#takeoff">이륙하라 16기</a><a href="#cloudhill">구름언덕</a></nav>
+</header>
+<main>
+  <div class="wrap intro">
+    <h1>데스크탑과 Chrome을 같은 풍경으로</h1>
+    <p>직접 만든 테마를 한 쌍씩 모았습니다. 하나만 받아도 됩니다.</p>
+  </div>
+
+  <section class="couple takeoff" id="takeoff" aria-labelledby="takeoff-name">
+    <div class="wrap">
+      <div class="name"><h2 id="takeoff-name">이륙하라 16기</h2><p>종이비행기를 날리는 SSAFY 16기 테마</p></div>
+      <div class="pair">
+        <article class="half">
+          <img src="img/takeoff-desktop.webp" width="1152" height="648" alt="노을 진 공항을 보며 종이비행기를 날리는 캐릭터 배경화면">
+          <div class="info">
+            <h3>데스크탑</h3>
+            <p>움직이는 배경화면, 위젯, 아이콘, 커서를 골라 바꾸는 Windows 앱입니다.</p>
+            <div class="act"><a class="get" href="https://lmg3111977.github.io/ssafy-live-wallpaper-downloads/">데스크탑 받으러 가기</a></div>
+          </div>
+        </article>
+        <article class="half">
+          <img src="img/takeoff-day.webp" width="1280" height="800" alt="파란 하늘과 활주로가 있는 Chrome 새 탭">
+          <div class="info">
+            <h3>Chrome 테마</h3>
+            <fieldset><legend>미리 볼 테마</legend>
+              <label><input type="radio" autocomplete="off" name="takeoff" checked data-img="img/takeoff-day.webp" data-alt="파란 하늘과 활주로가 있는 Chrome 새 탭">낮</label>
+              <label><input type="radio" autocomplete="off" name="takeoff" data-img="img/takeoff-night.webp" data-alt="보랏빛 하늘과 활주로가 있는 Chrome 새 탭">밤</label>
+            </fieldset>
+            <p>창 위쪽 색과 새 탭 배경을 바꿉니다. 낮과 밤, 그림 크기는 받는 화면에서 고릅니다.</p>
+            <div class="act"><a class="get" href="https://lmg3111977.github.io/ssafy-live-wallpaper-downloads/#chrome">Chrome 테마 받으러 가기</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="couple cloudhill" id="cloudhill" aria-labelledby="cloudhill-name">
+    <div class="wrap">
+      <div class="name"><h2 id="cloudhill-name">구름언덕</h2><p>풍차가 있는 호숫가 픽셀 아트 마을</p></div>
+      <div class="pair">
+        <article class="half">
+          <img src="img/cloudhill-desktop.webp" width="1280" height="720" loading="lazy" alt="풍차와 집이 있는 호숫가 마을 배경화면">
+          <div class="info">
+            <h3>데스크탑</h3>
+            <p>움직이는 배경, 달력·시계·날씨·음악 위젯, 폴더 아이콘을 바꿉니다. 설치 파일은 아직 준비 중입니다.</p>
+            <div class="act"><a class="get soon" href="https://lmg3111977.github.io/cloudhill/">데스크탑 소개 보기</a></div>
+          </div>
+        </article>
+        <article class="half">
+          <img src="img/cloudhill-live.webp" width="1280" height="800" loading="lazy" alt="시계와 검색창이 있는 호숫가 마을 새 탭">
+          <div class="info">
+            <h3>Chrome 테마</h3>
+            <fieldset><legend>받을 테마</legend>
+              <label><input type="radio" autocomplete="off" name="cloudhill" checked data-img="img/cloudhill-live.webp" data-alt="시계와 검색창이 있는 호숫가 마을 새 탭" data-href="https://chromewebstore.google.com/detail/ankhdgdlojiojibojknkopfbhlbkeaff" data-text="새 탭의 마을이 움직이고, 시간에 맞춰 하늘이 바뀝니다.">라이브 새 탭</label>
+              <label><input type="radio" autocomplete="off" name="cloudhill" data-img="img/cloudhill-day.webp" data-alt="낮 마을이 있는 Chrome 새 탭" data-href="https://chromewebstore.google.com/detail/hpgmbkgkmknndgbflfgaoaefgafplolk" data-text="창 위쪽 색과 새 탭 배경을 낮 마을로 바꿉니다.">주간 테마</label>
+              <label><input type="radio" autocomplete="off" name="cloudhill" data-img="img/cloudhill-night.webp" data-alt="불 켜진 밤 마을이 있는 Chrome 새 탭" data-href="https://chromewebstore.google.com/detail/eejfdlnjcoaedkejmmaonfmagdjobkme" data-text="창 위쪽 색과 새 탭 배경을 밤 마을로 바꿉니다.">달빛 테마</label>
+            </fieldset>
+            <p aria-live="polite">새 탭의 마을이 움직이고, 시간에 맞춰 하늘이 바뀝니다.</p>
+            <div class="act"><a class="get" href="https://chromewebstore.google.com/detail/ankhdgdlojiojibojknkopfbhlbkeaff">라이브 새 탭 받으러 가기</a><a href="https://lmg3111977.github.io/cloudhill-chrome/">설치 안내</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>모두 개인이 만든 비공식 프로젝트입니다. SSAFY, 삼성, Google과 관련이 없습니다.</p>
+  <p><a href="https://github.com/lmg3111977">만든 사람의 GitHub</a></p>
+</footer>
+<script>
+function show(input) {
+  const half = input.closest('.half'), { img, alt, href, text } = input.dataset;
+  half.querySelector('img').src = img;
+  half.querySelector('img').alt = alt;
+  if (href) {
+    half.querySelector('.info > p').textContent = text;
+    half.querySelector('.get').href = href;
+    half.querySelector('.get').textContent = input.parentElement.textContent + ' 받으러 가기';
+  }
+}
+document.querySelectorAll('input[type=radio]').forEach(input => input.addEventListener('change', () => show(input)));
+</script>
+</body>
+</html>
